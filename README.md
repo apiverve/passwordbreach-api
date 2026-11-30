@@ -1,6 +1,6 @@
 # [Password Breach Checker API](https://apiverve.com/marketplace/passwordbreach?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Password Breach Checker tells you whether a password appears in the Pwned Passwords corpus of passwords exposed in data breaches. Send the password or its SHA-1 hash and get a breached flag. Paid plans add how many times it was seen and a risk level.
+Password Breach Checker tells you whether a password has been pwned: whether it appears in the Pwned Passwords corpus of passwords exposed in data breaches, the same corpus behind Have I Been Pwned. Send the password or its SHA-1 hash and get a breached flag. Paid plans add how many times it was seen and a risk level.
 
 The Password Breach Checker API provides a simple, reliable way to integrate password breach checker functionality into your applications. Built for developers who need production-ready password breach checker capabilities without the complexity of building from scratch.
 
