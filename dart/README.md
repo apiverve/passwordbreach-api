@@ -1,6 +1,6 @@
 # Password Breach Checker API - Dart/Flutter Client
 
-Password Breach Checker tells you whether a password appears in the Pwned Passwords corpus of passwords exposed in data breaches. Send the password or its SHA-1 hash and get a breached flag. Paid plans add how many times it was seen and a risk level.
+Password Breach Checker tells you whether a password has been pwned: whether it appears in the Pwned Passwords corpus of passwords exposed in data breaches, the same corpus behind Have I Been Pwned. Send the password or its SHA-1 hash and get a breached flag. Paid plans add how many times it was seen and a risk level.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_passwordbreach.svg)](https://pub.dev/packages/apiverve_passwordbreach)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_passwordbreach: ^1.2.6
+  apiverve_passwordbreach: ^1.2.7
 ```
 
 Then run:
